@@ -1,4 +1,4 @@
 [submodule "MakefileRiscv"]
-	path = RadiumRVATemplate/makefile-riscv
+	path = RadiumRVA/makefile-riscv
 	url = git@Lithium:Cpp/MakefileRiscv.git
 	branch = master
